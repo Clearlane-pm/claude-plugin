@@ -1,0 +1,18 @@
+{
+  "name": "clearlane",
+  "metadata": {
+    "description": "Official Claude Code plugin for Clearlane."
+  },
+  "owner": {
+    "name": "Clearlane",
+    "email": "hello@clearlane.work",
+    "url": "https://clearlane.work"
+  },
+  "plugins": [
+    {
+      "name": "clearlane",
+      "source": "./",
+      "description": "Plan work, check what is overdue and draft client updates in Clearlane from Claude Code."
+    }
+  ]
+}

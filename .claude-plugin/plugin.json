@@ -1,0 +1,14 @@
+{
+  "name": "clearlane",
+  "displayName": "Clearlane",
+  "version": "0.1.0",
+  "description": "Plan work, check what is overdue and draft client updates in Clearlane from Claude Code.",
+  "author": {
+    "name": "Clearlane",
+    "email": "hello@clearlane.work",
+    "url": "https://clearlane.work"
+  },
+  "homepage": "https://clearlane.work/docs/connect-ai-apps",
+  "repository": "https://github.com/Clearlane-pm/claude-plugin",
+  "keywords": ["clearlane", "project-management", "clients", "mcp"]
+}

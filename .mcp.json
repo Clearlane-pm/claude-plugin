@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clearlane": {
+      "type": "http",
+      "url": "https://clearlane.work/mcp"
+    }
+  }
+}
