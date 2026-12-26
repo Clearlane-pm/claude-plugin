@@ -39,7 +39,7 @@ Claude can also invoke these skills on its own when a request matches. Clearlane
 - Plans always show a preview before anything is created. AI-created tasks and plans start hidden from the client by default.
 - Changes to more than 3 tasks also need a preview.
 - AI comments are internal. Only a person can share a comment with the client.
-- AI can mark work Done when asked. AI cannot mark a task Canceled, approve for a client, assign someone, set Waiting on client, change client visibility or delete projects, tasks or pages.
+- AI can mark work Done or Canceled when asked. AI cannot approve for a client, assign someone, set Waiting on client, change client visibility or delete projects, tasks or pages.
 - Task activity shows "AI via Claude Code" and an **Undo** button for changes made in the last 7 days.
 - You can disconnect at **Clearlane → Account settings → Connected apps**. Access stops immediately.
 
